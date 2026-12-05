@@ -1,0 +1,9 @@
+:root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; background: #080b12; color: #e5e7eb; }
+main { max-width: 44rem; margin: 7vh auto; padding: 1rem; }
+h1 { font-size: clamp(1.7rem, 5vw, 2.5rem); }
+fieldset { display: grid; gap: 1.25rem; margin: 0; padding: 1.5rem; border: 1px solid #344156; background: #101622; }
+label { display: grid; gap: .5rem; }
+input, textarea { font: 1rem/1.4 monospace; padding: .6rem; color: inherit; background: #080b12; border: 1px solid #49566b; }
+textarea { resize: vertical; }
+button { justify-self: start; padding: .6rem 1rem; color: #080b12; background: #22d3ee; border: 0; font: inherit; cursor: pointer; }
+output { display: block; margin-top: 1rem; overflow-wrap: anywhere; }
